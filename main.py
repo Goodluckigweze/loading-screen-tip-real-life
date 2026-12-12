@@ -1,14 +1,14 @@
 import os
 
-LINE = "Tip: Respect your laundry chair: after 7 days the clothes gain squatter's rights and the chair is legally theirs."
+LINE = "Tip: Sit on the bed in your towel for two minutes and your entire evening quietly resigns."
 
+assert len(LINE.split()) <= 25, "over the 25-word cap"
+assert len(LINE) <= 160, "over the 160-character cap"
+assert LINE.isascii(), "entry must be pure ASCII"
 
-def main():
-    os.makedirs("/output", exist_ok=True)
-    with open("/output/entry.txt", "w", encoding="ascii") as f:
-        f.write(LINE)
-    print(LINE)
+os.makedirs("/output", exist_ok=True)
+with open("/output/entry.txt", "w", encoding="ascii") as f:
+    f.write(LINE + "\n")
 
-
-if __name__ == "__main__":
-    main()
+print(LINE)
+print(f"{len(LINE.split())} words, {len(LINE)} characters")
