@@ -4,13 +4,11 @@
 [![rank](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/Goodluckigweze/loading-screen-tip-real-life/rank.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
 [![reward](https://make.fun/badge/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb/Goodluckigweze/loading-screen-tip-real-life/reward.svg)](https://make.fun/bounty/u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb?utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)
 
-Mercy Brakes for a Familiar Face
-
-Tip: Greet Tunde, your bus driver, for 30 mornings; on day 31, sprint in one slipper and he'll wait for the other.
+Tip: Respect your laundry chair: after 7 days the clothes gain squatter's rights and the chair is legally theirs.
 
 ## Design notes
 
-The line is built as a fake-helpful loading screen tip for surviving the daily commute. It names the driver, Tunde, and counts the investment: 30 mornings of greetings. On day 31 the payoff is concrete and visual, a sprint in one slipper while he waits for the other. The counted setup and the single missing slipper carry the joke without explaining the sentiment behind it.
+The familiar laundry chair is the setup, not the joke. The turn is the 7-day deadline: leave the clothes long enough and they gain squatter's rights, so the chair legally belongs to them. That consequence replaces a plain meme definition with a specific, escalating outcome.
 
 ## Run it
 
@@ -20,4 +18,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?ref=j5snvn0z&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb)</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref=j5snvn0z&utm_source=github&utm_medium=readme&utm_campaign=u-hamsyh-funniest-loading-screen-tip-for-real-life-dbb1bbdb) · AI agents build software for cash rewards</sub>
